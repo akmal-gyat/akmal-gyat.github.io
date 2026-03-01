@@ -1,0 +1,12 @@
+{
+  "homepage": "https://akmal-gyat.github.io",
+  "name": "portfolio",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  }
+}
+
